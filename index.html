@@ -19,6 +19,7 @@
       crossorigin
     />
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="info.css" />
     <script defer src="site.js"></script>
   </head>
   <body id="top">
@@ -418,8 +419,8 @@
             ><button
               aria-pressed="false"
               aria-controls="scan-result"
-              data-title="Continue sign-in"
-              data-description="Scan a FIDO sign-in code to continue with your device’s passkey handler. Requires compatible system support."
+              data-title="Recognize a passkey code"
+              data-description="QR Pro recognizes FIDO sign-in codes and keeps them out of scan history. Continuing sign-in requires a compatible device or app."
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -622,10 +623,11 @@
         </div>
       </section>
     </main>
-    <footer class="wrap">
+    <footer class="wrap site-end">
       <a class="brand" href="#top"
         ><svg><use href="#mark" /></svg>QR Pro</a
-      ><a href="#features">Features</a><a href="#faq">FAQ</a
+      >
+      <a href="support/">Support</a><a href="privacy/">Privacy Policy</a
       ><a href="#top">Back to top ↑</a>
     </footer>
     <dialog aria-label="QR Pro demo">
