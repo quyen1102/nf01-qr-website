@@ -617,3 +617,136 @@ video {
 .ticket img {
   image-rendering: pixelated;
 }
+
+#scan {
+  padding-top: clamp(64px, 7vw, 112px);
+}
+#scan > p {
+  margin: 16px 0 36px;
+}
+.explore,
+.formats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
+}
+.scan-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.scan-options button {
+  color: var(--dim);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 92px;
+  border-radius: var(--radius);
+  font-weight: 600;
+}
+.scan-options button:hover {
+  color: var(--paper);
+  background: var(--panel);
+}
+.scan-options button[aria-pressed="true"] {
+  color: var(--gold);
+  background: var(--panel);
+  box-shadow: inset 0 0 0 2px var(--gold);
+}
+.scan-options svg,
+.formats svg {
+  width: 30px;
+  height: 30px;
+}
+#scan-result {
+  background: var(--gold);
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(28px, 4vw, 64px);
+  border-radius: var(--radius);
+}
+#scan-result svg {
+  width: clamp(48px, 5vw, 80px);
+  height: auto;
+  stroke-width: 1.6;
+}
+#scan-result p {
+  color: inherit;
+  font-weight: 500;
+  font-size: clamp(17px, 1.35vw, 21px);
+}
+#scan-result h3 {
+  font-size: clamp(32px, 3.4vw, 56px);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  margin: 28px 0 16px;
+  text-wrap: balance;
+}
+.formats {
+  margin-top: var(--gap);
+  padding-block: 36px;
+  border-block: 1px solid var(--line);
+}
+.formats h3 {
+  margin: 0 0 14px;
+  font-size: clamp(22px, 2vw, 32px);
+  letter-spacing: -0.025em;
+}
+.formats svg {
+  color: var(--gold);
+  float: left;
+  margin: 4px 14px 0 0;
+}
+.formats p {
+  font-weight: 550;
+  color: var(--paper);
+  text-wrap: pretty;
+}
+.formats small {
+  display: block;
+  color: var(--dim);
+  font-size: 16px;
+  margin-top: 12px;
+  line-height: 1.5;
+}
+@media (min-width: 801px) and (max-width: 1000px) {
+  nav {
+    gap: 16px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 800px) {
+  .explore,
+  .formats {
+    grid-template-columns: 1fr;
+  }
+  .scan-options button {
+    min-height: 74px;
+    gap: 6px;
+    font-size: 15px;
+  }
+  .scan-options svg {
+    width: 25px;
+    height: 25px;
+  }
+  #scan-result {
+    min-height: 245px;
+    display: block;
+  }
+  #scan-result svg {
+    float: left;
+    width: 32px;
+    margin-right: 12px;
+  }
+  #scan-result h3 {
+    font-size: 28px;
+    margin: 0 0 18px;
+  }
+  .formats svg {
+    margin-top: 0;
+  }
+}

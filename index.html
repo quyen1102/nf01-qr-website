@@ -53,8 +53,8 @@
         ><svg><use href="#mark" /></svg>QR Pro</a
       >
       <nav id="nav" aria-label="Main">
-        <a href="#features">Features</a><button data-demo>How it works</button
-        ><a href="#faq">FAQ</a>
+        <a href="#features">Features</a><a href="#scan">Scan types</a
+        ><button data-demo>How it works</button><a href="#faq">FAQ</a>
       </nav>
       <a class="cta" href="#download"
         >Get the app
@@ -187,6 +187,405 @@
                 alt="Create a QR code"
               />
             </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap" id="scan" aria-labelledby="scan-title">
+        <h2 id="scan-title">What can I <em>scan?</em></h2>
+        <p>
+          QR Pro reads 13 formats. Choose a QR code type to see what happens
+          after you scan.
+        </p>
+        <div class="explore">
+          <div class="scan-options" role="group" aria-label="QR code content">
+            <button
+              aria-pressed="false"
+              aria-controls="scan-result"
+              data-title="Open a link"
+              data-description="Scan a menu, website or social profile. Check the address before opening it in your browser."
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-link2"
+                aria-hidden="true"
+              >
+                <path d="M9 17H7A5 5 0 0 1 7 7h2"></path>
+                <path d="M15 7h2a5 5 0 1 1 0 10h-2"></path>
+                <line x1="8" x2="16" y1="12" y2="12"></line></svg
+              >Link</button
+            ><button
+              aria-pressed="false"
+              aria-controls="scan-result"
+              data-title="Copy the text"
+              data-description="Read a note or reference number, then copy it into another app."
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-text"
+                aria-hidden="true"
+              >
+                <path d="M17 6.1H3"></path>
+                <path d="M21 12.1H3"></path>
+                <path d="M15.1 18H3"></path></svg
+              >Text</button
+            ><button
+              aria-pressed="true"
+              aria-controls="scan-result"
+              data-title="Join a network"
+              data-description="Scan a Wi-Fi code at a café. Check the network name and confirm the connection without typing a password."
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-wifi"
+                aria-hidden="true"
+              >
+                <path d="M12 20h.01"></path>
+                <path d="M2 8.82a15 15 0 0 1 20 0"></path>
+                <path d="M5 12.859a10 10 0 0 1 14 0"></path>
+                <path d="M8.5 16.429a5 5 0 0 1 7 0"></path></svg
+              >Wi-Fi</button
+            ><button
+              aria-pressed="false"
+              aria-controls="scan-result"
+              data-title="Draft an email"
+              data-description="Open your mail app with the recipient, subject and message filled in when the code includes them."
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-mail"
+                aria-hidden="true"
+              >
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg
+              >Email</button
+            ><button
+              aria-pressed="false"
+              aria-controls="scan-result"
+              data-title="Save a contact"
+              data-description="Scan a vCard or MeCard on a business card. Review the name, number and email before saving."
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-contact-round"
+                aria-hidden="true"
+              >
+                <path d="M16 2v2"></path>
+                <path d="M17.915 22a6 6 0 0 0-12 0"></path>
+                <path d="M8 2v2"></path>
+                <circle cx="12" cy="12" r="4"></circle>
+                <rect x="3" y="4" width="18" height="18" rx="2"></rect></svg
+              >Contact</button
+            ><button
+              aria-pressed="false"
+              aria-controls="scan-result"
+              data-title="Call a number"
+              data-description="Scan a phone number to open your dialer with the number filled in."
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-phone"
+                aria-hidden="true"
+              >
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                ></path></svg
+              >Phone</button
+            ><button
+              aria-pressed="false"
+              aria-controls="scan-result"
+              data-title="Write a message"
+              data-description="Open your messaging app with the recipient and any text included in the code. You choose when to send."
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-message-square-text"
+                aria-hidden="true"
+              >
+                <path
+                  d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                ></path>
+                <path d="M13 8H7"></path>
+                <path d="M17 12H7"></path></svg
+              >SMS</button
+            ><button
+              aria-pressed="false"
+              aria-controls="scan-result"
+              data-title="Add an event"
+              data-description="Scan an event invitation and add the date, time and location to your calendar."
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-calendar-plus"
+                aria-hidden="true"
+              >
+                <path d="M8 2v4"></path>
+                <path d="M16 2v4"></path>
+                <path
+                  d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8"
+                ></path>
+                <path d="M3 10h18"></path>
+                <path d="M16 19h6"></path>
+                <path d="M19 16v6"></path></svg
+              >Event</button
+            ><button
+              aria-pressed="false"
+              aria-controls="scan-result"
+              data-title="Open a map"
+              data-description="Turn coordinates in a location QR code into a pin in your maps app."
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-map-pin"
+                aria-hidden="true"
+              >
+                <path
+                  d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                ></path>
+                <circle cx="12" cy="10" r="3"></circle></svg
+              >Location</button
+            ><button
+              aria-pressed="false"
+              aria-controls="scan-result"
+              data-title="Continue sign-in"
+              data-description="Scan a FIDO sign-in code to continue with your device’s passkey handler. Requires compatible system support."
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-key-round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"
+                ></path>
+                <circle
+                  cx="16.5"
+                  cy="7.5"
+                  r=".5"
+                  fill="currentColor"
+                ></circle></svg
+              >Passkey</button
+            ><button
+              aria-pressed="false"
+              aria-controls="scan-result"
+              data-title="Set up two-factor authentication"
+              data-description="Open a setup code in a compatible authenticator app to add the account."
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-shield-check"
+                aria-hidden="true"
+              >
+                <path
+                  d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+                ></path>
+                <path d="m9 12 2 2 4-4"></path></svg
+              >2FA</button
+            ><button
+              aria-pressed="false"
+              aria-controls="scan-result"
+              data-title="Copy an account number"
+              data-description="Read the bank details on a Vietnamese VietQR transfer code and copy the account number. QR Pro does not transfer money."
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-landmark"
+                aria-hidden="true"
+              >
+                <line x1="3" x2="21" y1="22" y2="22"></line>
+                <line x1="6" x2="6" y1="18" y2="11"></line>
+                <line x1="10" x2="10" y1="18" y2="11"></line>
+                <line x1="14" x2="14" y1="18" y2="11"></line>
+                <line x1="18" x2="18" y1="18" y2="11"></line>
+                <polygon points="12 2 20 7 4 7"></polygon></svg
+              >VietQR
+            </button>
+          </div>
+          <div id="scan-result" aria-live="polite" aria-atomic="true">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-wifi"
+              aria-hidden="true"
+            >
+              <path d="M12 20h.01"></path>
+              <path d="M2 8.82a15 15 0 0 1 20 0"></path>
+              <path d="M5 12.859a10 10 0 0 1 14 0"></path>
+              <path d="M8.5 16.429a5 5 0 0 1 7 0"></path>
+            </svg>
+            <h3>Join a network</h3>
+            <p>
+              Scan a Wi-Fi code at a café. Check the network name and confirm
+              the connection without typing a password.
+            </p>
+          </div>
+        </div>
+        <div class="formats">
+          <div>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-barcode"
+              aria-hidden="true"
+            >
+              <path d="M3 5v14"></path>
+              <path d="M8 5v14"></path>
+              <path d="M12 5v14"></path>
+              <path d="M17 5v14"></path>
+              <path d="M21 5v14"></path>
+            </svg>
+            <h3>9 linear barcodes</h3>
+            <p>
+              EAN-13 · EAN-8 · UPC-A · UPC-E · Code&nbsp;128 · Code&nbsp;39 ·
+              Code&nbsp;93 · ITF-14 · Codabar
+            </p>
+            <small
+              >Scan a product barcode to search the web by its number. On iOS,
+              UPC-A may appear as EAN-13 with a leading zero.</small
+            >
+          </div>
+          <div>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-qr-code"
+              aria-hidden="true"
+            >
+              <rect width="5" height="5" x="3" y="3" rx="1"></rect>
+              <rect width="5" height="5" x="16" y="3" rx="1"></rect>
+              <rect width="5" height="5" x="3" y="16" rx="1"></rect>
+              <path d="M21 16h-3a2 2 0 0 0-2 2v3"></path>
+              <path d="M21 21v.01"></path>
+              <path d="M12 7v3a2 2 0 0 1-2 2H7"></path>
+              <path d="M3 12h.01"></path>
+              <path d="M12 3h.01"></path>
+              <path d="M12 16v.01"></path>
+              <path d="M16 12h1"></path>
+              <path d="M21 12v.01"></path>
+              <path d="M12 21v-1"></path>
+            </svg>
+            <h3>4 two-dimensional codes</h3>
+            <p>QR Code · Data Matrix · Aztec · PDF417</p>
+            <small
+              >Use QR mode for these formats. Available actions depend on the
+              content of the code.</small
+            >
           </div>
         </div>
       </section>

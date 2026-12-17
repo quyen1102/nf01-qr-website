@@ -45,3 +45,27 @@ for (const button of choices) {
     }
   };
 }
+
+const options = document.querySelectorAll(".scan-options button");
+const result = $("#scan-result");
+for (const option of options) {
+  option.onclick = () => {
+    if (option.getAttribute("aria-pressed") === "true") return;
+    for (const item of options)
+      item.setAttribute("aria-pressed", item === option);
+    result
+      .querySelector("svg")
+      .replaceWith(option.querySelector("svg").cloneNode(true));
+    result.querySelector("h3").textContent = option.dataset.title;
+    result.querySelector("p").textContent = option.dataset.description;
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      result.querySelector("svg").animate(
+        [
+          { transform: "scale(.88)", opacity: 0.5 },
+          { transform: "scale(1)", opacity: 1 },
+        ],
+        { duration: 180, easing: "ease-out" },
+      );
+    }
+  };
+}
